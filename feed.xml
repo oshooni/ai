@@ -6,7 +6,16 @@
   <atom:link href="https://noshooni.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>비개발자가 AI로 직접 만들기 위해 알아둘 것들. 클로드와 클로드 코드, 콘텐츠 자동화 실무 글과 매주 화·목 AI 소식을 올립니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 06:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0000</lastBuildDate>
+  <item>
+    <title>제미나이 에이전트·미니 출시, 워크스페이스에서 무엇이 되나요?</title>
+    <link>https://noshooni.com/blog/16/</link>
+    <guid isPermaLink="true">https://noshooni.com/blog/16/</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <dc:creator>오수인(노슈니)</dc:creator>
+    <category>AI 소식</category>
+    <description>2026년 12월 9일 구글이 업무용 AI 에이전트인 제미나이 에이전트(Gemini agent)를 전 세계 기업에 출시하고 전담 에이전트 미니를 공개했습니다. 쓸 수 있는 요금제, 할 수 있는 일, 회사 도입 전 주의점을 정리했습니다.</description>
+  </item>
   <item>
     <title>노션 노트테이커 출시, 어떤 요금제에서 무엇이 되나요?</title>
     <link>https://noshooni.com/blog/15/</link>
